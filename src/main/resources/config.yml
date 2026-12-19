@@ -1,0 +1,108 @@
+mensagens:
+  prefixo: "&8[&bCore&8] &7"
+
+teleporte:
+  expira-segundos: 30          # tempo para aceitar um pedido de teleporte
+  espera-segundos: 5           # contagem na tela antes de teleportar (vale para todos, inclusive OP)
+  cancelar-ao-sofrer-dano: true
+  cancelar-ao-mover: false
+
+casas:
+  maximo: 3                    # use a permissao core.homes.<numero> para dar mais
+
+rtp:
+  raio-min: 200
+  raio-max: 5000
+
+cla:
+  max-membros: 20
+  tag-min: 2
+  tag-max: 5
+  convite-expira-segundos: 60
+
+chat:
+  formato-ativo: true          # [CARGO] [CLA] Nome » mensagem
+
+economia:
+  inicial: 0                   # coins ao entrar pela primeira vez
+
+loja:
+  encantamento-3x3:
+    preco: 25000               # preco do livro 3x3 na loja
+  # preco de VENDA por unidade (nome do material: coins)
+  precos:
+    COBBLESTONE: 1
+    STONE: 1
+    DEEPSLATE: 1
+    DIRT: 1
+    SAND: 1
+    GRAVEL: 1
+    OAK_LOG: 3
+    BIRCH_LOG: 3
+    SPRUCE_LOG: 3
+    COAL: 5
+    CHARCOAL: 4
+    RAW_COPPER: 3
+    COPPER_INGOT: 4
+    RAW_IRON: 8
+    IRON_INGOT: 12
+    RAW_GOLD: 14
+    GOLD_INGOT: 20
+    REDSTONE: 3
+    LAPIS_LAZULI: 4
+    QUARTZ: 5
+    AMETHYST_SHARD: 6
+    DIAMOND: 120
+    EMERALD: 80
+    NETHERITE_SCRAP: 400
+    NETHERITE_INGOT: 1800
+    IRON_BLOCK: 108
+    GOLD_BLOCK: 180
+    DIAMOND_BLOCK: 1080
+    EMERALD_BLOCK: 720
+    WHEAT: 2
+    CARROT: 2
+    POTATO: 2
+    BEETROOT: 2
+    SUGAR_CANE: 2
+    PUMPKIN: 3
+    MELON_SLICE: 1
+    COOKED_BEEF: 6
+    COOKED_PORKCHOP: 6
+    COOKED_CHICKEN: 5
+    BREAD: 4
+    ROTTEN_FLESH: 1
+    BONE: 2
+    STRING: 2
+    SPIDER_EYE: 3
+    GUNPOWDER: 6
+    SLIME_BALL: 8
+    ENDER_PEARL: 15
+    BLAZE_ROD: 15
+    GHAST_TEAR: 40
+    PHANTOM_MEMBRANE: 12
+    SHULKER_SHELL: 150
+    NETHER_STAR: 2500
+    OBSIDIAN: 8
+    ANCIENT_DEBRIS: 300
+
+cabecas:
+  valor-base: 100              # valor de uma cabeca de quem tem 0 kills
+  por-kill: 50                 # quanto soma por kill que a VITIMA ja tinha
+  cooldown-mesmo-jogador-minutos: 10   # anti-farm: mesma vitima pelo mesmo assassino
+
+barreira-end:
+  ativo: true
+  dias-fechado: 7              # End fechado ate o dia 7
+  raio-inicial: 200            # no dia 7: ilha principal liberada
+  raio-final: 6000             # raio antes de remover a barreira
+  dias-total: 60               # no dia 60 nao ha mais barreira
+
+scoreboard:
+  ativo: true
+  titulo: "&b&lSERVIDOR"
+
+bot:
+  nome: "&6&lAjudante"
+  dicas-a-cada-minutos: 10
+  boas-vindas-titulo: "&bBem-vindo!"
